@@ -1,26 +1,5 @@
-@"
-# 码阶（CODE LEVEL）- Frontend
+# Vue 3 + TypeScript + Vite
 
-码阶是一个面向 Go 后端求职者的技能成长与职业进阶平台。
+This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
 
-## 技术栈
-
-- Vue 3
-- TypeScript
-- Vite
-- Element Plus
-- Pinia
-- Vue Router
-- Axios
-
-## 项目说明
-
-本仓库负责码阶平台的前端页面、用户交互和 API 调用。
-
-## 开发状态
-
-- [ ] Vue 工程初始化
-- [ ] Element Plus 集成
-- [ ] 路由配置
-- [ ] 首页开发
-- [ ] 后端 API 联调
+Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
